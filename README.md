@@ -157,7 +157,7 @@ In order to generate values for all the cells of the table, one has to repeat th
 In __Table 4__ and __Table 6__ the threshold $\theta$ has been set fixing $T = \lceil \frac{2}{3} \cdot c \rceil$, while in __Table 5__ and __Table 7__ the threshold $\theta$ has been set fixing $T = \lceil \frac{3}{4} \cdot c \rceil$. In all tables, the other parameters vary as described below:
 
 - $2 \leq C \leq 10$
-- $2 \leq N \leq 10$
+- $C \leq N \leq 10$
 - $0 \leq M \leq N$
 
 
