@@ -6,6 +6,20 @@ The scripts collected in this repository are used to produce the data reported i
 
 published in the proceedings of BCRA 2026: International Conference on Blockchain Research and Applications.
 
+
+## Requirements
+
+The experiments require:
+
+- [CADP](https://cadp.inria.fr/), including:
+  - LOTOS NT compiler (`lnt.open`)
+  - Script Verification Language (`svl`)
+  - BCG tools (`bcg_*`)
+- Python 3.x
+- Bash
+
+## Architecture
+
 The repository hosts two kinds of files:
 - templates : `./src/*.lnt` : LOTOS NT (part of the CADP suite)
 - scripts: 
@@ -17,7 +31,7 @@ Together they form a pipeline for verifying a model of the BBA* (Algorand's cons
 - __N__ : number of total nodes 
 - __M__ : number o malicious nodes
 - __C__ : number of nodes in the committee in charge of accepting blocks
-- __T__ : threshold of votes required for block commitment or bit adjustment (usually $T = \frac{2}{3}$)
+- __T__ : threshold of votes required for block commitment or bit adjustment (usually $T = \frac{2}{3} \cdot C$)
 
 The following constraints are assumed:
 - $M \leq N$ : malicious nodes cannot be more than the total number of nodes
