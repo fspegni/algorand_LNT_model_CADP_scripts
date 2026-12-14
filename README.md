@@ -154,7 +154,7 @@ In order to generate values for all the cells of the table, one has to repeat th
 - `CHANNELS.lnt` : adjust definitions of channels `Probability_h`, `Probability_v`, and `Probability_f`
 - `rename_prob.sh` : `P_H` and `1_MINUS_P_H` depends on __N__ and __M__ (i.e. `P_H` should be equal to $\frac{N}{M}$ and `1_MINUS_P_H` should be equal to 1 - `P_H`); similarly `P_V` should be set to $\frac{C}{N}$ since the probability of being a verifier is assumed to be the ratio between the committee size and the network size.
 
-In __Table 4__ and __Table 6__ the threshold $\theta$ has been set fixing $T = \ceil{ \frac{2}{3} \cdot c }$, while in __Table 5__ and __Table 7__ the threshold $\theta$ has been set fixing $T = \ceil{ \frac{3}{4} \cdot c }$. In all tables, the other parameters vary as described below:
+In __Table 4__ and __Table 6__ the threshold $\theta$ has been set fixing $T = \lceil \frac{2}{3} \cdot c \rceil$, while in __Table 5__ and __Table 7__ the threshold $\theta$ has been set fixing $T = \lceil \frac{3}{4} \cdot c \rceil$. In all tables, the other parameters vary as described below:
 
 - $2 \leq C \leq 10$
 - $2 \leq N \leq 10$
