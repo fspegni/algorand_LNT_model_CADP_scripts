@@ -60,7 +60,7 @@ In particular no script is involved, since the configuration is fully fixed in t
 - `CHANNELS.lnt` : channels are used to model process action types
 - `NODE.lnt` : defines the template of a generic single process in the network and the stepts it can take internally based on the interactions with peers
 - `COUNTER.lnt` : it models the view each node has of the votes expressed by its peears; each node in the Algorand blockchain is indeed the product of process `NODE` and `COUNTER`; 
-- `PARAMETERS.lnt` :  it collects relevant parameters describing the network of processes (N, M, C, T, previously introduced)
+- `PARAMETERS.lnt` :  it collects relevant parameters describing the network of processes (_N_, _M_, _C_, _T_, previously introduced)
 
 By model-checking the file `ALGORAND.lnt` one can verify the above properties in a scenario with 8 __honest__ nodes. Indeed, let us observe that they instantiate the `NODE` process 8 times, always passing `HONEST` as second parameter. In this context, `HONEST` is one of the enumerated values accepted by the custom type `Morality` (see `./src/TYPES.lnt`) and expected as second argument when declaring process `NODE` in the omonymous module (see `./src/NODE.lnt`). 
 
