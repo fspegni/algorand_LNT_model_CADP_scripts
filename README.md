@@ -28,14 +28,17 @@ The repository hosts two kinds of files:
 * `./src/scripts/*.svl` : Script Verification Language (part of the CADP suite)
  
 Together they form a pipeline for verifying a model of the BBA* (Algorand's consensus algorithm) for a fixed configuration. A BBA* configuration is given by three core parameters: 
-- __N__ : number of total nodes 
-- __M__ : number o malicious nodes
-- __C__ : number of nodes in the committee in charge of accepting blocks
-- __T__ : threshold of votes required for block commitment or bit adjustment (e.g. we tested $T = \frac{2}{3} \cdot C$ or $T = \frac{3}{4} \cdot c$)
+- _N_ : number of total nodes 
+- _M_ : number of malicious nodes
+- _C_ : number of nodes in the voting committee
+- _T_ : threshold of votes required for block commitment or bit adjustment (e.g. we tested $T = \frac{2}{3} \cdot C$ or $T = \frac{3}{4} \cdot c$)
 
 The following constraints are assumed:
-- $M \leq N$ : malicious nodes cannot be more than the total number of nodes
-- $M + C \leq N$ : committee nodes cannot be malicious
+- $C \geq 2$ : the committee has at least two nodes
+- $C \leq N$ : there are at least $C$ nodes in the network
+- $0 \leq M \leq N$ : there are at most $N$ malicious nodes in the network
+
+
 
 
 # Fixed scenario
