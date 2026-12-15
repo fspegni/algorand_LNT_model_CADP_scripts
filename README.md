@@ -31,7 +31,7 @@ Together they form a pipeline for verifying a model of the BBA* (Algorand's cons
 - __N__ : number of total nodes 
 - __M__ : number o malicious nodes
 - __C__ : number of nodes in the committee in charge of accepting blocks
-- __T__ : threshold of votes required for block commitment or bit adjustment (usually $T = \frac{2}{3} \cdot C$)
+- __T__ : threshold of votes required for block commitment or bit adjustment (e.g. we tested $T = \frac{2}{3} \cdot C$ or $T = \frac{3}{4} \cdot c$)
 
 The following constraints are assumed:
 - $M \leq N$ : malicious nodes cannot be more than the total number of nodes
