@@ -118,33 +118,6 @@ SBNDC.svl
        <.. MALGORAND_min.aut
        <.. classes.txt
 
-SBNDC_prob.svl
- |--> minimizer.svl    
- |     <.. NODE.lnt     
- |     ..> MALGORAND_min.bcg
- |     ..> MALGORAND_min.aut            
- |--> bcg_cut.sh        
- |     <.. MALGORAND_min.bcg
- |     ..> MALGORAND_restriction.bcg     
- |--> bcg_cmp
- |     <.. MALGORAND_restriction.bcg
- |     ..> classes.txt               
- '--> high_transitions.py
-       <.. MALGORAND_min.aut
-       <.. classes.txt
-
-BSNNI.svl
- '--> minimizer.svl                  
-       <.. NODE.lnt
-       ..> MALGORAND_min.bcg
-       ..> MALGORAND_min.aut
-
-BSNNI_prob.svl
- '--> minimizer.svl         
-       <.. NODE.lnt         
-       ..> MALGORAND_min.bcg
-       ..> MALGORAND_min.aut
-
 prob_model_checking.sh             
  |--> bcs_labels
  |    <.. add_proba.ren                     
