@@ -1,10 +1,10 @@
 % cd ..
-% DEFAULT_PROCESS_FILE = "NODE.lnt"
+% DEFAULT_PROCESS_FILE="NODE.lnt"
 
 % GENERATE() {
-%    ID = $1
-%    HMD = $2
-%    FILE = $3
+%    ID=$1
+%    HMD=$2
+%    FILE=$3
      "$FILE.bcg" = generation of NODE [...] ($ID, $HMD);
      "${FILE}_min.bcg" = branching reduction of
                          hide all but RECEIVE_BLOCK_PROPOSAL, BOYCOTT, PROPAGATE,
@@ -55,9 +55,9 @@
                          "MALGORAND_vis.bcg";
 
 "MALGORAND_min_prob.bcg" = branching probabilistic reduction of
-                           hide PROPAGATE, SYNC in
-                              strong probabilistic reduction of
-                              "MALGORAND_vis.bcg";
+                           hide PROPAGATE, SYNC in
+                              strong probabilistic reduction of
+                              "MALGORAND_vis.bcg";
 
 % bcg_io "MALGORAND_min.bcg" "MALGORAND_min.aut"
 
