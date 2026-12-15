@@ -108,6 +108,8 @@ SBNDC.svl
  |     <.. NODE.lnt              
  |     ..> MALGORAND_min.bcg
  |     ..> MALGORAND_min.aut
+ |     ..> MALGORAND_min_prob.bcg
+ |     ..> MALGORAND_min_prob.aut
  |--> bcg_cut.sh                       
  |     <.. MALGORAND_min.bcg
  |     ..> MALGORAND_restriction.bcg    
