@@ -2,9 +2,9 @@
 
 The scripts collected in this repository are used to produce the data reported in the following paper:
 
-"A Formal Model of Algorand BBA* Consensus with Its Noninterference Analysis and Probabilistic Verification via CADP", A. Esposito, F.P. Rossi, M. Bernardo. F. Fabris, F. Spegni
+_"A Formal Model of Algorand BBA* Consensus with Its Noninterference Analysis and Probabilistic Verification via CADP"_, A. Esposito, F.P. Rossi, M. Bernardo. F. Fabris, F. Spegni
 
-published in the proceedings of BCRA 2026: International Conference on Blockchain Research and Applications.
+published in the proceedings of _BCRA 2026: International Conference on Blockchain Research and Applications_.
 
 
 ## Requirements
