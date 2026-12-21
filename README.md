@@ -23,9 +23,9 @@ The experiments require:
 The repository hosts two kinds of files:
 - templates : `./src/*.lnt` : LOTOS New Technology (specification language accepted by the CADP suite)
 - scripts: 
-* `./src/scripts/*.sh` : Bash
-* `./src/scripts/*.py` : Python
-* `./src/scripts/*.svl` : Script Verification Language (part of the CADP suite)
+    * `./src/scripts/*.sh` : Bash
+    * `./src/scripts/*.py` : Python
+    * `./src/scripts/*.svl` : Script Verification Language (part of the CADP suite)
  
 Together they form a pipeline for verifying a model of the BBA* (Algorand's consensus algorithm) for a fixed configuration. A BBA* configuration is given by three core parameters: 
 - _N_ : number of total nodes 
