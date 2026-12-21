@@ -1,4 +1,4 @@
-# Probabilistic Analysis of Algorand BBA* Consensus Algorithm
+# Noninterference Analysis and Probabilistic Verification of Algorand BBA* Consensus Algorithm
 
 The scripts collected in this repository are used to produce the data reported in the following paper:
 
